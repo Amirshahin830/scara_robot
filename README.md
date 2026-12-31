@@ -53,5 +53,27 @@ const char* STATIC_IP    = "";
 const char* GATEWAY_IP   = "";  
 const char* SUBNET_MASK  = "";  
 const char* DNS_IP       = "";  
+# Markers for arm detection  
+
+## Code 0  
+
+<img width="475" height="445" alt="0" src="https://github.com/user-attachments/assets/8b35dfba-3d85-44c6-8cd4-f8c520e4ead8" />  
+
+## Code 1  
+
+<img width="505" height="462" alt="1" src="https://github.com/user-attachments/assets/5fc83dcf-b61f-4e2a-80be-9a9d4217455b" />  
+
+## Code 2  
+
+<img width="477" height="455" alt="2" src="https://github.com/user-attachments/assets/049bfa7a-2b8d-4258-a798-c26e2276903e" />  
+
+## sample 
+
+<img width="514" height="555" alt="image" src="https://github.com/user-attachments/assets/e44d580b-852b-47d3-b6e8-face3f48400a" />  
+
+
+
+
+
 
 
