@@ -1,0 +1,53 @@
+
+name: Download External File
+
+on:
+  workflow_dispatch:
+    inputs:
+      download_url:
+        description: 'Direct download URL'
+        required: true
+        type: string
+      file_name:
+        description: 'File name'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Download File
+        env:
+          DOWNLOAD_URL: ${{ inputs.download_url }}
+          FILE_NAME: ${{ inputs.file_name }}
+        run: |
+          if [[ ! "$FILE_NAME" =~ ^[A-Za-z0-9._-]+$ ]]; then
+            echo "Invalid file name"
+            exit 1
+          fi
+
+          mkdir -p downloads
+
+          curl -fL --retry 3 \
+            "$DOWNLOAD_URL" \
+            -o "downloads/$FILE_NAME"
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add downloads/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Download external file"
+            git push
+          fi
