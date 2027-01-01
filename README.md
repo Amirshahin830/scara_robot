@@ -71,6 +71,9 @@ const char* DNS_IP       = "";
 
 <img width="514" height="555" alt="image" src="https://github.com/user-attachments/assets/e44d580b-852b-47d3-b6e8-face3f48400a" />  
 
+<img width="576" height="1280" alt="photo_2027-01-01_03-31-35" src="https://github.com/user-attachments/assets/d40f0aea-2ec5-4922-b344-fda430e7c5b8" />  
+
+
 
 
 
