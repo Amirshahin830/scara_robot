@@ -40,7 +40,7 @@ ESP32 GND	Common GND
 # Construction Tips
 For the first arm, since it needs to support a greater load without bending, it is best to use aluminum two sheets should be layered together to achieve the necessary strength. Ideally, the connection point between the first arm and the first motor should be located somewhere between the middle and the end of the arm to avoid placing excessive strain on the motor. Additionally, a plastic washer must be used when attaching the first arm to the first motor to ensure a secure connection.
 For the second arm (the pointer), a plastic arm is sufficient.  
-# Connection
+# WiFiConnection
 Your mobile phone and the robot must be connected to the same Wi-Fi network.  
 Then, assign values ​​to the following parameters in the code before uploading.  
 const char* WIFI_SSID     = "";  
