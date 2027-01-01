@@ -32,11 +32,6 @@ GND	ULN2003 GND (Motor 1)
 GND	ULN2003 GND (Motor 2)  
 ESP32 GND	Common GND  
 3.3V / GPIO logic	Buzzer module (according to its specifications)  
-### Communication  
-- Wi-Fi: Wireless communication between ESP32 and the control application.  
-- HTTP Server: Port 80.  
-- POST /api/move: Motor movement commands.  
-- GET /api/status: System status.  
 # Construction Tips
 For the first arm, since it needs to support a greater load without bending, it is best to use aluminum two sheets should be layered together to achieve the necessary strength. Ideally, the connection point between the first arm and the first motor should be located somewhere between the middle and the end of the arm to avoid placing excessive strain on the motor. Additionally, a plastic washer must be used when attaching the first arm to the first motor to ensure a secure connection.
 For the second arm (the pointer), a plastic arm is sufficient.  
@@ -46,13 +41,15 @@ Then, assign values ​​to the following parameters in the code before uploadi
 const char* WIFI_SSID     = "";  
 const char* WIFI_PASSWORD = "";  
 
-// Static IP configuration  
-// Fill all values before using static IP.  
-
 const char* STATIC_IP    = "";  
 const char* GATEWAY_IP   = "";  
 const char* SUBNET_MASK  = "";  
 const char* DNS_IP       = "";  
+### Communication  
+- Wi-Fi: Wireless communication between ESP32 and the control application.  
+- HTTP Server: Port 80.  
+- POST /api/move: Motor movement commands.  
+- GET /api/status: System status.  
 # Markers for arm detection  
 
 ## Code 0  
